@@ -2,14 +2,14 @@
  "last_line": {
   "mafia": "MAFIA",
   "old money": "WEALTH",
-  "classy": "CLASS"
+  "classy": "Rich Class"
  },
  "track_uses": {
   "1MMcl0VFIja-nGpXJuAUTa5q5nErHTUYJ": 7,
   "14NCBFmsQYD_NoIwmnrOaGMefeKU-erjg": 4,
   "1s6-ip8O7dQDd6CiOs6Y5t74bbaV--t6H": 3,
   "1T-9pNeDGCGwSHaVKlGD77Zj_UUESJG5J": 7,
-  "1Hr_zamW6sGGylb3AkX9YAH5CRAGZG6j5": 3,
+  "1Hr_zamW6sGGylb3AkX9YAH5CRAGZG6j5": 4,
   "1h5VFYpDKNNXAwo7BMBDd7bkmC0FqC9GF": 3,
   "1rFtg8twfExTKENxyZeOO2l4t44ipWFJY": 6,
   "1B8QKiPiBT29II_XDei-QJsN234UeqaPV": 3,
@@ -18,8 +18,8 @@
   "1EjCy77x6gOGXPY3Gvl_2F0qPP_rpa1tF": 3,
   "1578ZR8NZQghZb5MYJ3VoeATZnIrBfaqd": 3
  },
- "theme_i": 38,
- "last_slot": "2027-01-01T22:52:00+05:30",
+ "theme_i": 39,
+ "last_slot": "2027-01-02T00:22:00+05:30",
  "bad_clips": [
   "1vml60TwAXRVshvMT4H1s69tN1dFgo2fz",
   "1OuA6R8n9DakIVKAPLkc0S9M4MZGIdiP7",
@@ -97,6 +97,9 @@
   "1DVF43-EHEYLrjTsSLJS0_tNj9IpzgCAV",
   "1itDGWmFXKdqq2zmN6LSB49IkzVwcFt3l",
   "1Gr9j8j8Ku3i4-Gf3e58iJNkBs3cfqLOC",
-  "1liePMiaAQX-nQdsXpFAq3pF9N6ykMk0Y"
+  "1liePMiaAQX-nQdsXpFAq3pF9N6ykMk0Y",
+  "1v39uDkXOvxAKIXbwfe1NE8LDbKDiXvYk",
+  "1XFV0uMGaK-CWJ-Uc9_BZJIxADJDztjiB",
+  "1GbfrvxbicuVAc2yfMK80y2Vj2Ne0Ax-i"
  ]
 }
